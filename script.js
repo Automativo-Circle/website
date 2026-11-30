@@ -1,10 +1,6 @@
-/* Circle — script.js */
+/* Circle Claims — script.js */
 (function () {
   "use strict";
-
-  // Anno corrente nel footer
-  var anno = document.getElementById("anno");
-  if (anno) anno.textContent = new Date().getFullYear();
 
   // Menu mobile
   var toggle = document.querySelector(".nav-toggle");
@@ -46,35 +42,5 @@
     daRivelare.forEach(function (el) { io.observe(el); });
   } else {
     daRivelare.forEach(function (el) { el.classList.add("visibile"); });
-  }
-
-  // Contatori delle statistiche
-  var contatori = document.querySelectorAll("[data-count]");
-  function animaContatore(el) {
-    var fine = parseInt(el.getAttribute("data-count"), 10) || 0;
-    var durata = 1200;
-    var inizio = null;
-    function passo(istante) {
-      if (!inizio) inizio = istante;
-      var prog = Math.min((istante - inizio) / durata, 1);
-      el.textContent = Math.round(fine * (1 - Math.pow(1 - prog, 3))) + "+";
-      if (prog < 1) requestAnimationFrame(passo);
-    }
-    requestAnimationFrame(passo);
-  }
-  if (contatori.length && "IntersectionObserver" in window) {
-    var ioContatori = new IntersectionObserver(function (voci) {
-      voci.forEach(function (voce) {
-        if (voce.isIntersecting) {
-          animaContatore(voce.target);
-          ioContatori.unobserve(voce.target);
-        }
-      });
-    }, { threshold: 0.6 });
-    contatori.forEach(function (el) { ioContatori.observe(el); });
-  } else {
-    contatori.forEach(function (el) {
-      el.textContent = (el.getAttribute("data-count") || "0") + "+";
-    });
   }
 })();
