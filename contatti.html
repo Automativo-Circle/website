@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contatti — Circle Claims</title>
+  <link rel="icon" href="assets/circle-logo.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="assets/circle-logo.png" type="image/png">
+  <meta name="description" content="Contatta Circle Claims: raccontaci come lavora la tua carrozzeria o il tuo studio, ti mostriamo Circle in azione.">
+  <meta property="og:title" content="Contatti — Circle Claims">
+  <meta property="og:description" content="Raccontaci come lavora la tua carrozzeria o il tuo studio: ti mostriamo Circle in azione.">
+  <meta property="og:image" content="assets/circle-logo.png">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigazione principale">
+      <a class="brand" href="index.html" aria-label="Circle Claims — torna alla home">
+        <picture>
+          <source srcset="assets/circle-logo.svg" type="image/svg+xml">
+          <img src="assets/circle-logo.png" alt="Circle Claims" width="120" height="71">
+        </picture>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#prodotti">Prodotti</a></li>
+        <li><a href="index.html#software">Software</a></li>
+        <li><a href="principi.html">Principi</a></li>
+        <li><a class="btn btn-primary btn-small" href="contatti.html">Contatti</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenuto">
+    <!-- ===================== HERO PAGINA ===================== -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Percorso"><a href="index.html">Home</a> / <span aria-current="page">Contatti</span></nav>
+        <h1>Parla con noi</h1>
+        <p class="hero-sub">Raccontaci come lavora la tua carrozzeria o il tuo studio: ti mostriamo Circle in azione.</p>
+      </div>
+    </section>
+
+    <!-- ===================== CONTENUTO ===================== -->
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-col">
+          <p class="section-kicker">Per chi è Circle</p>
+          <h3>Se al sei in un flusso di sinistri, Circle è per te</h3>
+          <p>Circle nasce per chi lavora ogni giorno nel processo del sinistro auto, dal principio alla fine:</p>
+          <ul class="feature-list">
+            <li><strong>Carrozzerie</strong> che vogliono gestire richieste, produzione e consegna in un unico flusso.</li>
+            <li><strong>Periti</strong> che cercano una valutazione guidata, senza moduli liberi e fogli sparsi.</li>
+            <li><strong>Compagnie</strong> che vogliono un dialogo asincrono con gli attori, senza telefonate di controllo.</li>
+          </ul>
+          <p>Se ti riconosci in uno di questi ruoli, <strong>parla con noi</strong>: ti mostriamo come Circle si collega a ciò che già usi.</p>
+          <div class="contact-card">
+            <p class="contact-label">Scrivici</p>
+            <a class="mail" href="mailto:it@circleclaims.it">it@circleclaims.it</a>
+            <p class="contact-note">Circle Claims S.r.l. — Startup innovativa, Milano</p>
+          </div>
+        </div>
+        <div class="contact-col">
+          <form id="form-contatti" class="form-card" novalidate>
+            <h3>Scrivici un messaggio</h3>
+            <p class="form-note">Il form apre la tua email con tutto già compilato: nessun dato resta da noi.</p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="f-nome">Nome e cognome</label>
+                <input id="f-nome" name="nome" type="text" required autocomplete="name" placeholder="Mario Rossi">
+              </div>
+              <div class="field">
+                <label for="f-ruolo">Ruolo</label>
+                <select id="f-ruolo" name="ruolo" required>
+                  <option value="">Seleziona…</option>
+                  <option value="Carrozzeria">Carrozzeria</option>
+                  <option value="Perito">Perito</option>
+                  <option value="Compagnia">Compagnia</option>
+                  <option value="Altro">Altro</option>
+                </select>
+              </div>
+              <div class="field field-full">
+                <label for="f-email">Email</label>
+                <input id="f-email" name="email" type="email" required autocomplete="email" placeholder="nome@azienda.it">
+              </div>
+              <div class="field field-full">
+                <label for="f-messaggio">Messaggio</label>
+                <textarea id="f-messaggio" name="messaggio" rows="5" required placeholder="Raccontaci come lavora la tua realtà…"></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Invia messaggio</button>
+            <p class="form-privacy">Inviando il messaggio accetti di essere contattato all'indirizzo che fornisci.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="section cta">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <h2>Il sinistro, gestito dal principio alla fine</h2>
+          <p>Vuoi vederlo all'opera? Parla con noi e ti mostriamo Circle in azione.</p>
+          <a class="btn btn-light" href="mailto:it@circleclaims.it">it@circleclaims.it</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <picture>
+          <source srcset="assets/circle-logo.svg" type="image/svg+xml">
+          <img src="assets/circle-logo.png" alt="Circle Claims" width="104" height="62">
+        </picture>
+        <p>Il sinistro auto, gestito dal principio alla fine.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Prodotti</h4>
+        <ul>
+          <li><a href="carrozzerie.html">Circle Carrozzerie</a></li>
+          <li><a href="periti.html">Circle Periti</a></li>
+          <li><a href="tracking.html">Tracking sinistri</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Azienda</h4>
+        <ul>
+          <li><a href="principi.html">Il nostro approccio</a></li>
+          <li><a href="contatti.html">Contatti</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Scrivici</h4>
+        <ul>
+          <li><a class="mail" href="mailto:it@circleclaims.it">it@circleclaims.it</a></li>
+          <li><span class="footer-fisso">Milano, Italia</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© 2026 Circle Claims S.r.l. — Startup innovativa, Milano</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

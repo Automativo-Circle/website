@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="titolo-mp" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <title id="titolo-mp">Interfaccia di Circle Periti: foto del danno, voci guidate e invio documentazione</title>
+  <defs>
+    <linearGradient id="gradP" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#406ae0"/>
+      <stop offset="1" stop-color="#40bce5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- finestra -->
+  <rect x="16" y="16" width="688" height="448" rx="18" fill="#ffffff" stroke="#e2e7f2" stroke-width="2"/>
+  <rect x="16" y="16" width="688" height="42" rx="18" fill="#f2f5fb"/>
+  <rect x="16" y="42" width="688" height="16" fill="#f2f5fb"/>
+  <circle cx="46" cy="37" r="6" fill="#f0a9a5"/>
+  <circle cx="68" cy="37" r="6" fill="#f3d291"/>
+  <circle cx="90" cy="37" r="6" fill="#a9dcb6"/>
+  <rect x="250" y="27" width="220" height="20" rx="10" fill="#ffffff" stroke="#e2e7f2"/>
+  <text x="360" y="41" text-anchor="middle" font-size="11.5" fill="#8b93a3">app.circleclaims.it/perizia</text>
+
+  <text x="48" y="98" font-size="18" font-weight="700" fill="#16181d">Perizia guidata · SIN-2041</text>
+  <text x="48" y="120" font-size="12.5" fill="#555b64">Flusso strutturato: ogni fase della valutazione ha il suo passo</text>
+
+  <!-- pannello foto danno -->
+  <rect x="48" y="140" width="300" height="230" rx="14" fill="#0d1230"/>
+  <g stroke="#40bce5" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M84 288l14-34h84l14 34"/>
+    <path d="M78 288h120v22H78z"/>
+    <circle cx="104" cy="313" r="6"/>
+    <circle cx="172" cy="313" r="6"/>
+    <path d="M98 254l8-16h40l8 16"/>
+  </g>
+  <!-- marker danno -->
+  <circle cx="196" cy="268" r="11" fill="#ffffff" stroke="#406ae0" stroke-width="3"/>
+  <text x="196" y="273" text-anchor="middle" font-size="12" font-weight="800" fill="#406ae0">1</text>
+  <circle cx="112" cy="236" r="11" fill="#ffffff" stroke="#406ae0" stroke-width="3"/>
+  <text x="112" y="241" text-anchor="middle" font-size="12" font-weight="800" fill="#406ae0">2</text>
+  <text x="198" y="352" text-anchor="middle" font-size="12" fill="#aeb6d4">Foto del danno · 2 danni marcati</text>
+
+  <!-- pannello voci di danno -->
+  <text x="380" y="162" font-size="14" font-weight="700" fill="#16181d">Voci di danno</text>
+  <g font-size="13" fill="#2b2f36">
+    <rect x="380" y="176" width="292" height="40" rx="10" fill="#f6f7f9"/>
+    <circle cx="402" cy="196" r="8" fill="#406ae0"/>
+    <path d="M398 196l3 3 6-7" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="420" y="201">Paraurti anteriore</text>
+    <text x="656" y="201" text-anchor="end" font-weight="700">€ 420</text>
+
+    <rect x="380" y="224" width="292" height="40" rx="10" fill="#f6f7f9"/>
+    <circle cx="402" cy="244" r="8" fill="#406ae0"/>
+    <path d="M398 244l3 3 6-7" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="420" y="249">Cofano — ammaccatura</text>
+    <text x="656" y="249" text-anchor="end" font-weight="700">€ 310</text>
+
+    <rect x="380" y="272" width="292" height="40" rx="10" fill="#f6f7f9"/>
+    <circle cx="402" cy="292" r="8" fill="none" stroke="#b9c2d8" stroke-width="2"/>
+    <text x="420" y="297">Portiera sx — da valutare</text>
+    <text x="656" y="297" text-anchor="end" fill="#8b93a3">—</text>
+  </g>
+
+  <line x1="380" y1="324" x2="672" y2="324" stroke="#e8ecf6" stroke-width="2"/>
+  <text x="380" y="348" font-size="12.5" fill="#555b64">Totale stimato finora</text>
+  <text x="656" y="348" text-anchor="end" font-size="17" font-weight="800" fill="#406ae0">€ 730</text>
+
+  <rect x="380" y="368" width="292" height="42" rx="10" fill="url(#gradP)"/>
+  <text x="526" y="394" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">Invia perizia a carrozzeria e compagnia</text>
+
+  <!-- passi del flusso -->
+  <g font-size="11.5">
+    <circle cx="66" cy="424" r="10" fill="#406ae0"/>
+    <text x="66" y="428" text-anchor="middle" fill="#ffffff" font-weight="700">1</text>
+    <text x="84" y="428" fill="#16181d" font-weight="600">Ispezione</text>
+    <circle cx="220" cy="424" r="10" fill="#406ae0"/>
+    <text x="220" y="428" text-anchor="middle" fill="#ffffff" font-weight="700">2</text>
+    <text x="238" y="428" fill="#16181d" font-weight="600">Voci di danno</text>
+    <circle cx="386" cy="424" r="10" fill="#40bce5"/>
+    <text x="386" y="428" text-anchor="middle" fill="#ffffff" font-weight="700">3</text>
+    <text x="404" y="428" fill="#16181d" font-weight="600">Documentazione</text>
+    <circle cx="556" cy="424" r="10" fill="none" stroke="#b9c2d8" stroke-width="2"/>
+    <text x="556" y="428" text-anchor="middle" fill="#8b93a3" font-weight="700">4</text>
+    <text x="574" y="428" fill="#8b93a3" font-weight="600">Invio</text>
+  </g>
+</svg>

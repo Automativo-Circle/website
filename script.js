@@ -1,46 +1,91 @@
-/* Circle Claims — script.js */
+/* =========================================================
+   Circle Claims — script.js
+   Menu mobile, evidenziazione voce attiva, reveal on scroll,
+   form contatti via mailto (nessun dato inviato a server).
+   ========================================================= */
 (function () {
-  "use strict";
+  'use strict';
 
-  // Menu mobile
-  var toggle = document.querySelector(".nav-toggle");
-  var menu = document.getElementById("menu");
+  /* ---------- Menu mobile ---------- */
+  var toggle = document.querySelector('.nav-toggle');
+  var menu = document.getElementById('menu');
   if (toggle && menu) {
-    toggle.addEventListener("click", function () {
-      var aperto = menu.classList.toggle("aperto");
-      toggle.setAttribute("aria-expanded", aperto ? "true" : "false");
-      toggle.setAttribute("aria-label", aperto ? "Chiudi il menu" : "Apri il menu");
+    toggle.addEventListener('click', function () {
+      var open = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? 'Chiudi il menu' : 'Apri il menu');
     });
-    // Chiude il menu dopo la scelta di una voce
-    menu.addEventListener("click", function (e) {
-      if (e.target.closest("a")) {
-        menu.classList.remove("aperto");
-        toggle.setAttribute("aria-expanded", "false");
+    menu.addEventListener('click', function (e) {
+      if (e.target.closest('a')) {
+        menu.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
       }
     });
   }
 
-  // Ombra sull'header durante lo scorrimento
-  var header = document.querySelector(".site-header");
+  /* ---------- Ombra header allo scroll ---------- */
+  var header = document.querySelector('.site-header');
   if (header) {
-    window.addEventListener("scroll", function () {
-      header.classList.toggle("evidenziato", window.scrollY > 8);
-    }, { passive: true });
+    var onScroll = function () {
+      header.classList.toggle('scrolled', window.scrollY > 8);
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
   }
 
-  // Animazioni di ingresso
-  var daRivelare = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (voci) {
-      voci.forEach(function (voce) {
-        if (voce.isIntersecting) {
-          voce.target.classList.add("visibile");
-          io.unobserve(voce.target);
+  /* ---------- Voce menu attiva (aria-current) ---------- */
+  var path = location.pathname.replace(/\/$/, '');
+  var page = path.split('/').pop() || 'index.html';
+  document.querySelectorAll('.menu a[href]').forEach(function (a) {
+    var href = a.getAttribute('href');
+    if (href === page || (page === 'index.html' && href === 'index.html')) {
+      a.setAttribute('aria-current', 'page');
+    }
+  });
+
+  /* ---------- Reveal on scroll ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && revealEls.length) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.15 });
-    daRivelare.forEach(function (el) { io.observe(el); });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function (el) { io.observe(el); });
   } else {
-    daRivelare.forEach(function (el) { el.classList.add("visibile"); });
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---------- Form contatti via mailto ---------- */
+  var form = document.getElementById('form-contatti');
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var get = function (id) {
+        return (document.getElementById(id) || {}).value || '';
+      };
+      var nome = get('f-nome').trim();
+      var ruolo = get('f-ruolo');
+      var email = get('f-email').trim();
+      var msg = get('f-messaggio').trim();
+      if (!nome || !ruolo || !email || !msg) {
+        form.classList.add('form-error');
+        return;
+      }
+      form.classList.remove('form-error');
+      var subject = 'Circle — contatto da ' + ruolo + ': ' + nome;
+      var body =
+        'Nome: ' + nome + '\n' +
+        'Ruolo: ' + ruolo + '\n' +
+        'Email: ' + email + '\n\n' +
+        'Messaggio:\n' + msg + '\n';
+      var href = 'mailto:it@circleclaims.it'
+        + '?subject=' + encodeURIComponent(subject)
+        + '&body=' + encodeURIComponent(body);
+      window.location.href = href;
+    });
   }
 })();

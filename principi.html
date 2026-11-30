@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I nostri principi — Come Circle pensa il sinistro</title>
+  <link rel="icon" href="assets/circle-logo.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="assets/circle-logo.png" type="image/png">
+  <meta name="description" content="I quattro principi che guidano Circle: esecuzione non solo stima, modello federato, assistenti AI che dialogano, convivenza con i gestionali esistenti.">
+  <meta property="og:title" content="I nostri principi — Come Circle pensa il sinistro">
+  <meta property="og:description" content="I quattro principi che guidano Circle: esecuzione, federazione, AI asincrona, convivenza con i gestionali.">
+  <meta property="og:image" content="assets/circle-logo.png">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigazione principale">
+      <a class="brand" href="index.html" aria-label="Circle Claims — torna alla home">
+        <picture>
+          <source srcset="assets/circle-logo.svg" type="image/svg+xml">
+          <img src="assets/circle-logo.png" alt="Circle Claims" width="120" height="71">
+        </picture>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#prodotti">Prodotti</a></li>
+        <li><a href="index.html#software">Software</a></li>
+        <li><a href="principi.html">Principi</a></li>
+        <li><a class="btn btn-primary btn-small" href="contatti.html">Contatti</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenuto">
+    <!-- ===================== HERO PAGINA ===================== -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Percorso"><a href="index.html">Home</a> / <span aria-current="page">Principi</span></nav>
+        <h1>Il nostro approccio</h1>
+        <p class="hero-sub">Quattro principi, zero complicazioni. Le scelte di progetto che guidano tutto quello che costruiamo in Circle.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="contatti.html">Parla con noi</a>
+          <a class="btn btn-ghost" href="#principi">Scopri i principi</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRINCIPIO 1 ===================== -->
+    <section class="section" id="principi">
+      <div class="container split">
+        <div class="split-body">
+          <p class="section-kicker">Principio 01</p>
+          <h3>Esecuzione, non solo stima</h3>
+          <p>Nel mondo dei sinistri il valore si misure a fine processo: quando il veicolo è riparato e il pagamento arrivato. Il resto è solo passaggio.</p>
+          <p>Per questo Circle non si ferma alla valutazione: copre tutto il percorso, dalla richiesta alla riparazione al pagamento. Ogni fase è un pezzo dello stesso cerchio, non un documento che si passa da un ufficio all'altro.</p>
+          <ul class="feature-list">
+            <li><strong>Un flusso, non tanti moduli.</strong> Richiesta, perizia, riparazione e pagamento restano collegati.</li>
+            <li><strong>Nessun passaggio morto.</strong> Ogni informazione prodotta in una fase arriva pronta nella successiva.</li>
+          </ul>
+        </div>
+        <div class="split-media reveal">
+          <figure class="figure">
+            <img src="assets/img/flusso-sinistro.svg" alt="Il flusso Circle in quattro fasi: richiesta, perizia, riparazione e pagamento" width="960" height="300">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRINCIPIO 2 ===================== -->
+    <section class="section section-muted">
+      <div class="container split split-reverse">
+        <div class="split-body">
+          <p class="section-kicker">Principio 02</p>
+          <h3>Dati in mano a chi li produce</h3>
+          <p>Chi lavora genera informazioni: la carrozzeria conosce il veicolo, il perito il danno, la compagnia il quadro complessivo. In molti modelli questi dati finiscono in un sistema centrale che nessuno riconosce più come proprio.</p>
+          <p>Circle adotta un <strong>modello federato</strong>: la piattaforma connette, non centralizza. Ogni attore resta proprietario dei propri dati e li condivide solo nella misura in cui il flusso lo richiede.</p>
+        </div>
+        <div class="split-media reveal">
+          <figure class="figure">
+            <img src="assets/img/modello-federato.svg" alt="Schema del modello federato: Circle connette i nodi senza centralizzare i dati, che restano a chi li produce" width="820" height="440">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRINCIPIO 3 ===================== -->
+    <section class="section">
+      <div class="container split">
+        <div class="split-body">
+          <p class="section-kicker">Principio 03</p>
+          <h3>Assistenti AI che parlano tra loro</h3>
+          <p>La coordinazione tra carrozzeria, perito e compagnia oggi vive di telefonate, email e attese. Il vero collo di bottiglia non è il lavoro, ma il fatto che le giornate di tre professionisti debbano coincidere per fare avanzare un sinistro.</p>
+          <p>In Circle ogni attore ha un <strong>assistente AI</strong> che lo rappresenta nel flusso: gli assistenti dialogano in modo asincrono, scambiano richieste e conferme, e portano all'attenzione umana solo ciò che merita una decisione.</p>
+        </div>
+        <div class="split-media reveal">
+          <figure class="figure">
+            <img src="assets/img/rete-ai.svg" alt="Schema della rete di assistenti AI: carrozzeria, perito e compagnia dialogano in modo asincrono" width="820" height="460">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRINCIPIO 4 ===================== -->
+    <section class="section section-muted">
+      <div class="container split split-reverse">
+        <div class="split-body">
+          <p class="section-kicker">Principio 04</p>
+          <h3>Convivenza con gli strumenti esistenti</h3>
+          <p>Ogni officina e ogni studio ha già i suoi gestionali verticali, costruiti negli anni. Chiedere di sostituirli significa chiedere di buttare competenza e abitudini che funzionano.</p>
+          <p>Circle non compete con i gestionali: <strong>lavora accanto a loro</strong>. Dove il gestionale verticale è forte, Circle lo alimenta; dove il flusso tra attori manca, Circle lo crea. L'obiettivo è il cerchio completo, non la sostituzione.</p>
+        </div>
+        <div class="split-media reveal">
+          <div class="figure figure-plain">
+            <div class="convivenza-box">
+              <p class="convivenza-label">Gestionali verticali già in uso</p>
+              <div class="convivenza-row">
+                <span class="convivenza-chip">Gestionale officina</span>
+                <span class="convivenza-link" aria-hidden="true">↔</span>
+                <span class="convivenza-chip convivenza-circle">Circle</span>
+                <span class="convivenza-link" aria-hidden="true">↔</span>
+                <span class="convivenza-chip">Gestionale compagnia</span>
+              </div>
+              <p class="convivenza-note">Circle aggiunge il flusso tra gli attori, non sostituisce gli strumenti.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="section cta">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <h2>Un approccio, tre prodotti</h2>
+          <p>Vuoi vedere come questi principi diventano strumenti concreti? Scopri i prodotti o parla con noi.</p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="index.html#software">Scopri i prodotti</a>
+            <a class="btn btn-outline-light" href="contatti.html">Parla con noi</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <picture>
+          <source srcset="assets/circle-logo.svg" type="image/svg+xml">
+          <img src="assets/circle-logo.png" alt="Circle Claims" width="104" height="62">
+        </picture>
+        <p>Il sinistro auto, gestito dal principio alla fine.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Prodotti</h4>
+        <ul>
+          <li><a href="carrozzerie.html">Circle Carrozzerie</a></li>
+          <li><a href="periti.html">Circle Periti</a></li>
+          <li><a href="tracking.html">Tracking sinistri</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Azienda</h4>
+        <ul>
+          <li><a href="principi.html">Il nostro approccio</a></li>
+          <li><a href="contatti.html">Contatti</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Scrivici</h4>
+        <ul>
+          <li><a class="mail" href="mailto:it@circleclaims.it">it@circleclaims.it</a></li>
+          <li><span class="footer-fisso">Milano, Italia</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© 2026 Circle Claims S.r.l. — Startup innovativa, Milano</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" role="img" aria-labelledby="titolo-federato" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <title id="titolo-federato">Modello federato: ogni attore resta proprietario dei propri dati, Circle li connette</title>
+  <defs>
+    <radialGradient id="glowF" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#40bce5" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#40bce5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="820" height="440" fill="url(#glowF)"/>
+
+  <!-- hub centrale: Circle connette -->
+  <circle cx="410" cy="220" r="70" fill="#ffffff" stroke="#40bce5" stroke-width="3" stroke-dasharray="4 10" stroke-linecap="round"/>
+  <g stroke="#406ae0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M396 228c-6-6-6-16 0-22s16-6 22 0M424 212c6 6 6 16 0 22s-16 6-22 0"/>
+    <path d="M410 206l0 0M410 234l0 0"/>
+  </g>
+  <text x="410" y="248" text-anchor="middle" font-size="13.5" font-weight="700" fill="#16181d">Circle</text>
+  <text x="410" y="266" text-anchor="middle" font-size="11.5" fill="#555b64">connette, non</text>
+  <text x="410" y="282" text-anchor="middle" font-size="11.5" fill="#555b64">centralizza</text>
+
+  <!-- connessioni -->
+  <g stroke="#9fb4ec" stroke-width="2.5" stroke-linecap="round">
+    <path d="M216 220 H 338"/>
+    <path d="M482 220 H 604"/>
+    <path d="M282 116 C 320 130 360 158 372 182"/>
+    <path d="M448 258 C 470 290 500 316 522 330"/>
+  </g>
+
+  <!-- nodo Carrozzeria -->
+  <g>
+    <rect x="96" y="182" width="120" height="76" rx="16" fill="#ffffff" stroke="#dfe6f6" stroke-width="2"/>
+    <g stroke="#406ae0" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="122" y="200" width="20" height="16" rx="3"/>
+      <path d="M126 200v-5a6 6 0 0 1 12 0v5"/>
+    </g>
+    <text x="156" y="244" text-anchor="middle" font-size="13.5" font-weight="700" fill="#16181d">Carrozzeria</text>
+    <text x="156" y="260" text-anchor="middle" font-size="11" fill="#555b64">dati di officina</text>
+  </g>
+
+  <!-- nodo Perito -->
+  <g>
+    <rect x="228" y="66" width="120" height="76" rx="16" fill="#ffffff" stroke="#dfe6f6" stroke-width="2"/>
+    <g stroke="#406ae0" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="254" y="84" width="20" height="16" rx="3"/>
+      <path d="M258 84v-5a6 6 0 0 1 12 0v5"/>
+    </g>
+    <text x="288" y="128" text-anchor="middle" font-size="13.5" font-weight="700" fill="#16181d">Perito</text>
+    <text x="288" y="144" text-anchor="middle" font-size="11" fill="#555b64">dati di perizia</text>
+  </g>
+
+  <!-- nodo Compagnia -->
+  <g>
+    <rect x="604" y="182" width="120" height="76" rx="16" fill="#ffffff" stroke="#dfe6f6" stroke-width="2"/>
+    <g stroke="#406ae0" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="630" y="200" width="20" height="16" rx="3"/>
+      <path d="M634 200v-5a6 6 0 0 1 12 0v5"/>
+    </g>
+    <text x="664" y="244" text-anchor="middle" font-size="13.5" font-weight="700" fill="#16181d">Compagnia</text>
+    <text x="664" y="260" text-anchor="middle" font-size="11" fill="#555b64">dati di polizza</text>
+  </g>
+
+  <!-- nodo flusso condiviso -->
+  <g>
+    <rect x="494" y="312" width="120" height="76" rx="16" fill="#ffffff" stroke="#dfe6f6" stroke-width="2"/>
+    <g stroke="#406ae0" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="520" y="330" width="20" height="16" rx="3"/>
+      <path d="M524 330v-5a6 6 0 0 1 12 0v5"/>
+    </g>
+    <text x="554" y="374" text-anchor="middle" font-size="13.5" font-weight="700" fill="#16181d">Sinistro</text>
+    <text x="554" y="390" text-anchor="middle" font-size="11" fill="#555b64">dati del caso</text>
+  </g>
+
+  <text x="410" y="424" text-anchor="middle" font-size="14" font-weight="600" fill="#406ae0">I dati restano a chi li produce: Circle vede solo ciò che serve al flusso</text>
+</svg>

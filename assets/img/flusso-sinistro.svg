@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="titolo-flusso" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <title id="titolo-flusso">Il flusso Circle: dalla richiesta alla riparazione al pagamento</title>
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#406ae0"/>
+      <stop offset="1" stop-color="#40bce5"/>
+    </linearGradient>
+    <linearGradient id="gradV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#406ae0"/>
+      <stop offset="1" stop-color="#40bce5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- linea di connessione -->
+  <line x1="140" y1="118" x2="820" y2="118" stroke="#c9d6f4" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+
+  <!-- STEP 1: Richiesta -->
+  <circle cx="140" cy="118" r="46" fill="url(#gradV)"/>
+  <g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 100h18l8 8v28h-26z"/>
+    <path d="M133 114h14M133 122h14M133 130h9"/>
+  </g>
+  <text x="140" y="200" text-anchor="middle" font-size="19" font-weight="700" fill="#16181d">1 · Richiesta</text>
+  <text x="140" y="224" text-anchor="middle" font-size="13.5" fill="#555b64">La carrozzeria apre</text>
+  <text x="140" y="242" text-anchor="middle" font-size="13.5" fill="#555b64">il sinistro</text>
+
+  <!-- freccia 1 -->
+  <path d="M214 118h24" stroke="#8fa5e8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M232 111l10 7-10 7" fill="none" stroke="#8fa5e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- STEP 2: Perizia -->
+  <circle cx="300" cy="118" r="46" fill="url(#gradV)"/>
+  <g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="295" cy="112" r="12"/>
+    <path d="M304 121l12 12"/>
+    <path d="M290 112h10M295 107v10"/>
+  </g>
+  <text x="300" y="200" text-anchor="middle" font-size="19" font-weight="700" fill="#16181d">2 · Perizia</text>
+  <text x="300" y="224" text-anchor="middle" font-size="13.5" fill="#555b64">Il danno viene</text>
+  <text x="300" y="242" text-anchor="middle" font-size="13.5" fill="#555b64">valutato e guidato</text>
+
+  <!-- freccia 2 -->
+  <path d="M374 118h24" stroke="#8fa5e8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M392 111l10 7-10 7" fill="none" stroke="#8fa5e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- STEP 3: Riparazione -->
+  <circle cx="460" cy="118" r="46" fill="url(#gradV)"/>
+  <g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M444 126l6-16h20l6 16"/>
+    <path d="M442 126h36v8h-36z"/>
+    <circle cx="452" cy="138" r="3.4"/>
+    <circle cx="468" cy="138" r="3.4"/>
+  </g>
+  <text x="460" y="200" text-anchor="middle" font-size="19" font-weight="700" fill="#16181d">3 · Riparazione</text>
+  <text x="460" y="224" text-anchor="middle" font-size="13.5" fill="#555b64">I lavori partono</text>
+  <text x="460" y="242" text-anchor="middle" font-size="13.5" fill="#555b64">in officina</text>
+
+  <!-- freccia 3 -->
+  <path d="M534 118h24" stroke="#8fa5e8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M552 111l10 7-10 7" fill="none" stroke="#8fa5e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- STEP 4: Pagamento -->
+  <circle cx="620" cy="118" r="46" fill="url(#gradV)"/>
+  <g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="620" cy="112" r="14"/>
+    <path d="M615 112h10M620 105v14M616 108h8M616 116h8"/>
+  </g>
+  <text x="620" y="200" text-anchor="middle" font-size="19" font-weight="700" fill="#16181d">4 · Pagamento</text>
+  <text x="620" y="224" text-anchor="middle" font-size="13.5" fill="#555b64">Chiusura e</text>
+  <text x="620" y="242" text-anchor="middle" font-size="13.5" fill="#555b64">liquidazione</text>
+
+  <!-- freccia di chiusura del cerchio -->
+  <path d="M680 118 C 720 118 740 108 740 80 C 740 34 500 20 300 26" fill="none" stroke="url(#grad)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M308 20l-12 6 12 7" fill="none" stroke="#406ae0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="520" y="62" text-anchor="middle" font-size="14" font-weight="600" fill="#406ae0">tutti sullo stesso flusso, senza telefonate e fogli volanti</text>
+</svg>
