@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Circle Carrozzerie — Il processo in officina, gestito end-to-end</title>
+  <link rel="icon" href="assets/circle-logo.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="assets/circle-logo.png" type="image/png">
+  <meta name="description" content="Circle Carrozzerie: gestione del processo in officina, dalla richiesta del cliente alla consegna del veicolo, con funzioni di controllo della produzione.">
+  <meta property="og:title" content="Circle Carrozzerie — Il processo in officina, gestito end-to-end">
+  <meta property="og:description" content="Il processo in officina, dalla richiesta del cliente alla consegna del veicolo.">
+  <meta property="og:image" content="assets/circle-logo.png">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigazione principale">
+      <a class="brand" href="index.html" aria-label="Circle Claims — torna alla home">
+        <picture>
+          <source srcset="assets/circle-logo.svg" type="image/svg+xml">
+          <img src="assets/circle-logo.png" alt="Circle Claims" width="120" height="71">
+        </picture>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#prodotti">Prodotti</a></li>
+        <li><a href="index.html#software">Software</a></li>
+        <li><a href="principi.html">Principi</a></li>
+        <li><a class="btn btn-primary btn-small" href="contatti.html">Contatti</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenuto">
+    <!-- ===================== HERO PAGINA ===================== -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Percorso"><a href="index.html">Home</a> / <span aria-current="page">Circle Carrozzerie</span></nav>
+        <span class="badge">In sviluppo</span>
+        <h1>Circle Carrozzerie</h1>
+        <p class="hero-sub">Il processo in officina, gestito end-to-end: dalla richiesta del cliente alla consegna del veicolo, con funzioni di controllo della produzione.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="contatti.html">Parla con noi</a>
+          <a class="btn btn-ghost" href="#processo">Come funziona</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROBLEMA + SOLUZIONE ===================== -->
+    <section class="section">
+      <div class="container split">
+        <div class="split-media reveal">
+          <figure class="figure">
+            <img src="assets/img/mockup-carrozzerie.svg" alt="Anteprima dell'interfaccia di Circle Carrozzerie: richieste, commesse in officina e stato di avanzamento" width="720" height="480">
+          </figure>
+        </div>
+        <div class="split-body">
+          <p class="section-kicker">Perché Circle Carrozzerie</p>
+          <h3>Tutta l'officina in un unico flusso</h3>
+          <p>Oggi il lavoro in officina vive sparsi: richieste al telefono, pratiche su carta, aggiornamenti che si perdono. Con Circle Carrozzerie ogni sinistro ha un posto, un responsabile e uno stato.</p>
+          <ul class="feature-list">
+            <li><strong>Richieste in un unico posto.</strong> Nessun foglio volante: ogni cliente entra nel flusso digitale sin da subito.</li>
+            <li><strong>Controllo della produzione.</strong> Lo stato di ogni commessa è sempre visibile: in perizia, in lavorazione, pronta.</li>
+            <li><strong>Consegna senza intoppi.</strong> Quando il veicolo è pronto, il cerchio si chiude con la documentazione completa.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROCESSO ===================== -->
+    <section class="section section-muted" id="processo">
+      <div class="container split split-reverse">
+        <div class="split-body">
+          <p class="section-kicker">Il flusso completo</p>
+          <h3>Il sinistro sotto controllo, dal principio alla fine</h3>
+          <p>Circle Carrozzerie gestisce le fasi del processo in officina e le collega al resto del flusso: la perizia di Circle Periti e lo stato verso la compagnia non sono un mondo a parte.</p>
+          <ol class="mini-flow">
+            <li><span class="mini-num" aria-hidden="true">1</span><strong>Richiesta del cliente</strong>Il sinistro entra in piattaforma e apre una commessa con tutti i dettagli.</li>
+            <li><span class="mini-num" aria-hidden="true">2</span><strong>Perizia collegata</strong>La valutazione del danno arriva dal flusso di Circle Periti, in modo strutturato.</li>
+            <li><span class="mini-num" aria-hidden="true">3</span><strong>Lavori in officina</strong>Il controllo della produzione mostra dove si trova ogni commessa, in tempo reale.</li>
+            <li><span class="mini-num" aria-hidden="true">4</span><strong>Consegna e pagamento</strong>Veicolo consegnato, sinistro chiuso: lo stato resta aggiornato fino alla liquidazione.</li>
+          </ol>
+        </div>
+        <div class="split-media reveal">
+          <figure class="figure">
+            <img src="assets/img/flusso-sinistro.svg" alt="Il flusso Circle in quattro fasi: richiesta, perizia, riparazione e pagamento" width="960" height="300">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== A CHI È DEDICATO ===================== -->
+    <section class="section">
+      <div class="container">
+        <p class="section-kicker">Per chi è</p>
+        <h2 class="section-title">Fatto per chi lavora in officina</h2>
+        <p class="section-sub">Circle Carrozzerie è pensato per la realtà quotidiana della carrozzeria, non per il desk di un ufficio.</p>
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14l-1.5-5.5a2 2 0 0 0-1.9-1.5H8.4a2 2 0 0 0-1.9 1.5z"/><circle cx="8" cy="17.5" r="1.8"/><circle cx="16" cy="17.5" r="1.8"/></svg>
+            </div>
+            <h3>Carrozzerie</h3>
+            <p>Il gestionale che segue il veicolo dal momento in cui entra fino alla consegna, senza doppioni di dati.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/><path d="M17 16l2 2 3-3"/></svg>
+            </div>
+            <h3>Con chi lavora</h3>
+            <p>Periti e compagnie sono sullo stesso flusso: le informazioni arrivano dove servono, in modo asincrono.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>Con i gestionali esistenti</h3>
+            <p>Non chiede di buttare nulla: Circle lavora accanto ai gestionali verticali già in uso in officina.</p>
+          </article>
+        </div>
+        <div class="note-banner">
+          <div class="note-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>
+          </div>
+          <p><strong>Circle Carrozzerie è in sviluppo.</strong> Se vuoi provarlo tra i primi o raccontarci come lavora la tua officina, <a href="contatti.html">parla con noi</a>: il feedback dei primi utilizzatori sta modellando il prodotto.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="section cta">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <h2>Il tuo officina, dentro il cerchio</h2>
+          <p>Raccontaci come lavora la tua carrozzeria: ti mostriamo Circle Carrozzerie in azione.</p>
+          <a class="btn btn-light" href="contatti.html">Parla con noi</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <picture>
+          <source srcset="assets/circle-logo.svg" type="image/svg+xml">
+          <img src="assets/circle-logo.png" alt="Circle Claims" width="104" height="62">
+        </picture>
+        <p>Il sinistro auto, gestito dal principio alla fine.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Prodotti</h4>
+        <ul>
+          <li><a href="carrozzerie.html">Circle Carrozzerie</a></li>
+          <li><a href="periti.html">Circle Periti</a></li>
+          <li><a href="tracking.html">Tracking sinistri</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Azienda</h4>
+        <ul>
+          <li><a href="principi.html">Il nostro approccio</a></li>
+          <li><a href="contatti.html">Contatti</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Scrivici</h4>
+        <ul>
+          <li><a class="mail" href="mailto:it@circleclaims.it">it@circleclaims.it</a></li>
+          <li><span class="footer-fisso">Milano, Italia</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© 2026 Circle Claims S.r.l. — Startup innovativa, Milano</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
