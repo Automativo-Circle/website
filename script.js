@@ -10,15 +10,21 @@
   var toggle = document.querySelector('.nav-toggle');
   var menu = document.getElementById('menu');
   if (toggle && menu) {
+    var apriMenu = function (aperto) {
+      menu.classList.toggle('aperto', aperto);
+      toggle.setAttribute('aria-expanded', aperto ? 'true' : 'false');
+      toggle.setAttribute('aria-label', aperto ? 'Chiudi il menu' : 'Apri il menu');
+    };
     toggle.addEventListener('click', function () {
-      var open = menu.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      toggle.setAttribute('aria-label', open ? 'Chiudi il menu' : 'Apri il menu');
+      apriMenu(!menu.classList.contains('aperto'));
     });
     menu.addEventListener('click', function (e) {
-      if (e.target.closest('a')) {
-        menu.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
+      if (e.target.closest('a')) { apriMenu(false); }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menu.classList.contains('aperto')) {
+        apriMenu(false);
+        toggle.focus();
       }
     });
   }
@@ -27,18 +33,18 @@
   var header = document.querySelector('.site-header');
   if (header) {
     var onScroll = function () {
-      header.classList.toggle('scrolled', window.scrollY > 8);
+      header.classList.toggle('evidenziato', window.scrollY > 8);
     };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
   }
 
   /* ---------- Voce menu attiva (aria-current) ---------- */
-  var path = location.pathname.replace(/\/$/, '');
-  var page = path.split('/').pop() || 'index.html';
+  var path = location.pathname;
+  var page = /\/$/.test(path) || path === '' ? 'index.html' : (path.split('/').pop() || 'index.html');
   document.querySelectorAll('.menu a[href]').forEach(function (a) {
     var href = a.getAttribute('href');
-    if (href === page || (page === 'index.html' && href === 'index.html')) {
+    if (href === page || href === location.pathname) {
       a.setAttribute('aria-current', 'page');
     }
   });
@@ -49,14 +55,14 @@
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
-          entry.target.classList.add('in');
+          entry.target.classList.add('visibile');
           io.unobserve(entry.target);
         }
       });
     }, { threshold: 0.12 });
     revealEls.forEach(function (el) { io.observe(el); });
   } else {
-    revealEls.forEach(function (el) { el.classList.add('in'); });
+    revealEls.forEach(function (el) { el.classList.add('visibile'); });
   }
 
   /* ---------- Form contatti via mailto ---------- */
@@ -73,6 +79,8 @@
       var msg = get('f-messaggio').trim();
       if (!nome || !ruolo || !email || !msg) {
         form.classList.add('form-error');
+        var primoVuoto = form.querySelector('input:invalid, select:invalid, textarea:invalid');
+        if (primoVuoto) { primoVuoto.focus(); }
         return;
       }
       form.classList.remove('form-error');
