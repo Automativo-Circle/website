@@ -68,6 +68,13 @@
   }
   .card h3 { color: var(--dark); margin-bottom: 12px; font-size: 1.15rem; }
   .card p { font-size: .98rem; color: #555b64; }
+  .badge {
+    display: inline-block; margin-bottom: 14px;
+    padding: 4px 12px; border-radius: 999px;
+    font-size: .78rem; font-weight: 600; letter-spacing: .03em;
+    background: #e5edff; color: var(--accent);
+  }
+  .badge.roadmap { background: #eef0f3; color: #6a7280; }
   .principles li { margin: 14px 0 14px 20px; max-width: 700px; }
   footer {
     padding: 32px 6vw;
@@ -113,6 +120,27 @@
     <div class="card">
       <h3>Tracking sinistri</h3>
       <p>Tracciamento dei sinistri verso le compagnie assicurative, con dialogo asincrono e stato sempre aggiornato.</p>
+    </div>
+  </div>
+</section>
+
+<section id="software">
+  <h2>I nostri software</h2>
+  <div class="cards">
+    <div class="card">
+      <span class="badge">IN SVILUPPO</span>
+      <h3>Circle Carrozzerie</h3>
+      <p>Il gestionale del processo in officina: richieste, gestione della produzione e consegna del veicolo, con il flusso completo del sinistro sempre sotto controllo.</p>
+    </div>
+    <div class="card">
+      <span class="badge">IN SVILUPPO</span>
+      <h3>Circle Periti</h3>
+      <p>La perizia guidata: un flusso strutturato che accompagna il perito in ogni fase della valutazione, con documentazione e comunicazione verso carrozzeria e compagnia.</p>
+    </div>
+    <div class="card">
+      <span class="badge roadmap">IN ROADMAP</span>
+      <h3>Tracking sinistri</h3>
+      <p>Il tracciamento dei sinistri verso le compagnie assicurative: stato sempre aggiornato e dialogo asincrono tra i tre attori.</p>
     </div>
   </div>
 </section>
