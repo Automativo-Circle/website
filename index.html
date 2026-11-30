@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Circle Claims — Gestione dei sinistri auto</title>
+<meta name="description" content="Circle: la piattaforma che gestisce il processo del sinistro auto, dalla richiesta alla riparazione al pagamento. Carrozzerie, periti e compagnie sullo stesso flusso.">
+<style>
+  :root {
+    --dark: #16181d;
+    --accent: #2563eb;
+    --light: #f6f7f9;
+    --text: #2b2f36;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: #fff;
+    line-height: 1.6;
+  }
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 6vw;
+    border-bottom: 1px solid #e8eaee;
+  }
+  .logo { font-size: 1.3rem; font-weight: 700; color: var(--dark); letter-spacing: .02em; }
+  .logo span { color: var(--accent); }
+  nav a { margin-left: 28px; text-decoration: none; color: var(--text); font-size: .95rem; }
+  nav a:hover { color: var(--accent); }
+  .hero {
+    padding: 110px 6vw 90px;
+    background: var(--light);
+  }
+  .hero h1 {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    line-height: 1.15;
+    color: var(--dark);
+    max-width: 800px;
+  }
+  .hero p {
+    margin-top: 20px;
+    font-size: 1.15rem;
+    max-width: 640px;
+    color: #555b64;
+  }
+  .cta {
+    display: inline-block; margin-top: 36px;
+    padding: 14px 32px;
+    background: var(--accent); color: #fff;
+    border-radius: 8px; text-decoration: none; font-weight: 600;
+  }
+  .cta:hover { background: #1d4fd7; }
+  section { padding: 80px 6vw; }
+  section h2 { font-size: 1.8rem; color: var(--dark); margin-bottom: 36px; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+    max-width: 1100px;
+  }
+  .card {
+    padding: 28px;
+    border: 1px solid #e8eaee;
+    border-radius: 12px;
+  }
+  .card h3 { color: var(--dark); margin-bottom: 12px; font-size: 1.15rem; }
+  .card p { font-size: .98rem; color: #555b64; }
+  .principles li { margin: 14px 0 14px 20px; max-width: 700px; }
+  footer {
+    padding: 32px 6vw;
+    border-top: 1px solid #e8eaee;
+    font-size: .9rem;
+    color: #6a7280;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Circle<span>.</span></div>
+  <nav>
+    <a href="#prodotti">Prodotti</a>
+    <a href="#principi">Principi</a>
+    <a href="mailto:it@circleclaims.it">Contatti</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Il sinistro auto, gestito dal principio alla fine.</h1>
+  <p>Circle è la piattaforma che accompagna il processo del sinistro: dalla richiesta alla riparazione, al pagamento. Carrozzeria, perito e compagnia parlano sullo stesso flusso, senza telefonate e fogli volanti.</p>
+  <a class="cta" href="mailto:it@circleclaims.it">Parla con noi</a>
+</div>
+
+<section id="prodotti">
+  <h2>Cosa facciamo</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Circle Carrozzerie</h3>
+      <p>Il processo in officina, gestito end-to-end: dalla richiesta del cliente alla consegna del veicolo, con funzioni di controllo della produzione.</p>
+    </div>
+    <div class="card">
+      <h3>Circle Periti</h3>
+      <p>La perizia guidata: un flusso strutturato che supporta il perito in ogni fase della valutazione del danno.</p>
+    </div>
+    <div class="card">
+      <h3>Tracking sinistri</h3>
+      <p>Tracciamento dei sinistri verso le compagnie assicurative, con dialogo asincrono e stato sempre aggiornato.</p>
+    </div>
+  </div>
+</section>
+
+<section id="principi" style="background: var(--light);">
+  <h2>Il nostro approccio</h2>
+  <ul class="principles">
+    <li><strong>Esecuzione, non solo stima.</strong> Il valore è nel processo: dalla richiesta alla riparazione al pagamento.</li>
+    <li><strong>Dati in mano a chi li produce.</strong> Un modello federato in cui ogni attore resta proprietario dei propri dati.</li>
+    <li><strong>Assistenti AI che parlano tra loro.</strong> Carrozzeria, perito e compagnia dialogano in modo asincrono, senza dover sincronizzare le giornate.</li>
+    <li><strong>Convivenza con gli strumenti esistenti.</strong> Circle lavora accanto ai gestionali verticali già in uso.</li>
+  </ul>
+</section>
+
+<footer>
+  <div>© 2026 Circle Claims S.r.l. — Startup innovativa, Milano</div>
+  <div><a href="mailto:it@circleclaims.it">it@circleclaims.it</a></div>
+</footer>
+
+</body>
+</html>
