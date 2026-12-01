@@ -106,7 +106,7 @@
         'Ruolo: ' + ruolo + '\n' +
         'Email: ' + email + '\n\n' +
         'Messaggio:\n' + msg + '\n';
-      var href = 'mailto:it@circleclaims.it'
+      var href = 'mailto:info@circleclaims.it'
         + '?subject=' + encodeURIComponent(subject)
         + '&body=' + encodeURIComponent(body);
       window.location.href = href;
