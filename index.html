@@ -3,18 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Circle Claims — Gestione dei sinistri auto</title>
+  <title>Circle Claims — Il sinistro auto, gestito dal principio alla fine</title>
   <link rel="icon" href="assets/circle-logo.svg" type="image/svg+xml">
   <link rel="alternate icon" href="assets/circle-logo.png" type="image/png">
-  <meta name="description" content="Circle: la piattaforma che gestisce il processo del sinistro auto, dalla richiesta alla riparazione al pagamento. Carrozzerie, periti e compagnie sullo stesso flusso.">
-  <meta property="og:title" content="Circle Claims — Gestione dei sinistri auto">
-  <meta property="og:description" content="Circle: la piattaforma che gestisce il processo del sinistro auto, dalla richiesta alla riparazione al pagamento. Carrozzerie, periti e compagnie sullo stesso flusso.">
-  <meta property="og:image" content="assets/circle-logo.png">
+  <meta name="description" content="Circle è la piattaforma che accompagna il sinistro auto dalla richiesta alla riparazione al pagamento. Carrozzerie, periti e compagnie sullo stesso flusso, web e mobile: in ufficio, in officina e durante il sopralluogo.">
+  <meta name="theme-color" content="#406ae0">
+  <link rel="canonical" href="https://automativo-circle.github.io/website/">
+  <meta property="og:title" content="Circle Claims — Il sinistro auto, gestito dal principio alla fine">
+  <meta property="og:description" content="Carrozzerie, periti e compagnie sullo stesso flusso: dalla richiesta alla riparazione al pagamento. Web e mobile, in officina e durante il sopralluogo.">
+  <meta property="og:image" content="https://automativo-circle.github.io/website/assets/circle-logo.png">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://automativo-circle.github.io/website/">
+  <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Circle Claims",
+    "legalName": "Circle Claims S.r.l.",
+    "url": "https://automativo-circle.github.io/website/",
+    "logo": "https://automativo-circle.github.io/website/assets/circle-logo.png",
+    "email": "it@circleclaims.it",
+    "description": "Piattaforma per la gestione del sinistro auto dal principio alla fine: carrozzerie, periti e compagnie assicurative sullo stesso flusso.",
+    "address": { "@type": "PostalAddress", "addressLocality": "Milano", "addressCountry": "IT" }
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#contenuto">Salta al contenuto</a>
@@ -35,17 +52,19 @@
       </button>
       <ul class="menu" id="menu">
         <li><a href="index.html">Home</a></li>
-        <li><a href="index.html#prodotti">Prodotti</a></li>
-        <li><a href="index.html#software">Software</a></li>
+        <li><a href="#prodotti">Prodotti</a></li>
+        <li><a href="#perche">Perché Circle</a></li>
+        <li><a href="#investitori">Investitori</a></li>
         <li><a href="principi.html">Principi</a></li>
         <li><a class="btn btn-primary btn-small" href="contatti.html">Contatti</a></li>
       </ul>
     </nav>
   </header>
 
-  <main id="contenuto">
+  <main id="contenuto" tabindex="-1">
     <!-- ===================== HERO ===================== -->
     <section class="hero" id="top">
+      <div class="hero-cerchi" aria-hidden="true"></div>
       <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
       <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
       <div class="container hero-inner">
@@ -53,11 +72,27 @@
         <h1 class="reveal">Il sinistro auto, gestito <span class="grad-text">dal principio alla fine.</span></h1>
         <p class="hero-sub reveal">
           Circle è la piattaforma che accompagna il processo del sinistro: dalla richiesta alla riparazione,
-          al pagamento. Carrozzeria, perito e compagnia parlano sullo stesso flusso, senza telefonate e fogli volanti.
+          al pagamento. Carrozzeria, perito e compagnia parlano sullo stesso flusso, senza telefonate di
+          inseguimento e fogli volanti.
         </p>
         <div class="hero-actions reveal">
           <a class="btn btn-primary" href="contatti.html">Parla con noi</a>
           <a class="btn btn-ghost" href="#prodotti">Scopri i prodotti</a>
+        </div>
+        <div class="hero-chips reveal">
+          <span class="chip"><span class="chip-dot" aria-hidden="true"></span>Web e mobile: ufficio, officina e sopralluogo</span>
+          <span class="chip"><span class="chip-dot" aria-hidden="true"></span>I dati restano a chi li produce</span>
+          <span class="chip"><span class="chip-dot" aria-hidden="true"></span>Startup innovativa, Milano</span>
+        </div>
+        <div class="numbers reveal" role="list" aria-label="Circle in numeri">
+          <div class="number" role="listitem"><b>1</b><span>flusso condiviso, dal primo all'ultimo passo</span></div>
+          <div class="number" role="listitem"><b>3</b><span>attori: carrozzeria, perito e compagnia</span></div>
+          <div class="number" role="listitem"><b>4</b><span>fasi: richiesta, perizia, riparazione, pagamento</span></div>
+          <div class="number" role="listitem"><b>0</b><span>telefonate per sapere a che punto è un sinistro</span></div>
+
+        <figure class="hero-figure reveal">
+          <img src="assets/img/cerchio-sinistro-hero.jpg" alt="Diagramma a cerchio del servizio Circle: un'automobile al centro e, attorno, le quattro fasi della gestione del sinistro (01 Richiesta, 02 Perizia, 03 Riparazione, 04 Pagamento), con i tre attori coinvolti: carrozzeria, perito e compagnia." width="2048" height="677">
+        </figure>
         </div>
       </div>
     </section>
@@ -85,7 +120,7 @@
           <div class="step reveal">
             <span class="step-num" aria-hidden="true">3</span>
             <h3>Riparazione</h3>
-            <p>L'officina lavora con il controllo della produzione: ogni commessa sa dove arrivare.</p>
+            <p>L'officina lavora con il controllo della produzione: ogni commessa ha il suo stato, sempre visibile.</p>
           </div>
           <div class="step reveal">
             <span class="step-num" aria-hidden="true">4</span>
@@ -99,62 +134,75 @@
     <!-- ===================== PRODOTTI ===================== -->
     <section class="section section-muted" id="prodotti">
       <div class="container">
-        <p class="section-kicker">Cosa facciamo</p>
-        <h2 class="section-title">Un flusso unico, tre protagonisti</h2>
-        <p class="section-sub">Carrozzeria, perito e compagnia lavorano sulla stessa piattaforma, ognuno con il proprio strumento.</p>
+        <p class="section-kicker">Cosa costruiamo</p>
+        <h2 class="section-title">Un flusso unico, tre strumenti</h2>
+        <p class="section-sub">Carrozzeria, perito e compagnia lavorano sulla stessa piattaforma, ognuno con il proprio strumento. Ecco dove siamo nella roadmap.</p>
         <div class="grid-3">
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14l-1.5-5.5a2 2 0 0 0-1.9-1.5H8.4a2 2 0 0 0-1.9 1.5z"/><circle cx="8" cy="17.5" r="1.8"/><circle cx="16" cy="17.5" r="1.8"/><path d="M7 10l1.5-4h7L17 10"/></svg>
             </div>
+            <span class="badge">In sviluppo</span>
             <h3>Circle Carrozzerie</h3>
-            <p>Il processo in officina, gestito end-to-end: dalla richiesta del cliente alla consegna del veicolo, con funzioni di controllo della produzione.</p>
+            <p>Il gestionale del processo in officina: dalla richiesta del cliente alla consegna del veicolo, con il controllo della produzione e lo stato di ogni commessa in una sola vista.</p>
             <a class="card-link" href="carrozzerie.html">Scopri di più</a>
           </article>
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l1 3h3v13H5V6h3z"/><circle cx="12" cy="12" r="3.2"/><path d="M12 10.5v1.5l1 .8"/></svg>
             </div>
+            <span class="badge">In sviluppo</span>
             <h3>Circle Periti</h3>
-            <p>La perizia guidata: un flusso strutturato che supporta il perito in ogni fase della valutazione del danno.</p>
+            <p>La perizia guidata: un flusso strutturato che accompagna il perito in ogni fase della valutazione, con documentazione e comunicazione verso carrozzeria e compagnia.</p>
             <a class="card-link" href="periti.html">Scopri di più</a>
           </article>
           <article class="card reveal">
             <div class="card-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18l4-6 4 3 5-8 3 4"/><path d="M4 21h16"/></svg>
             </div>
+            <span class="badge badge-roadmap">In roadmap</span>
             <h3>Tracking sinistri</h3>
-            <p>Tracciamento dei sinistri verso le compagnie assicurative, con dialogo asincrono e stato sempre aggiornato.</p>
+            <p>Il tracciamento dei sinistri verso le compagnie assicurative: stato sempre aggiornato e dialogo asincrono tra i tre attori, senza telefonate di controllo.</p>
             <a class="card-link" href="tracking.html">Scopri di più</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ===================== SOFTWARE ===================== -->
-    <section class="section" id="software">
+    <!-- ===================== PERCHÉ CIRCLE ===================== -->
+    <section class="section" id="perche">
       <div class="container">
-        <p class="section-kicker">I nostri software</p>
-        <h2 class="section-title">Dove siamo, dove stiamo andando</h2>
-        <p class="section-sub">Tre prodotti, un unico obiettivo: chiudere il cerchio del sinistro.</p>
-        <div class="grid-3">
+        <p class="section-kicker">Perché Circle</p>
+        <h2 class="section-title">Quattro risposte a come lavora il mercato</h2>
+        <p class="section-sub">Niente tecnologia in cerca di un problema: ogni scelta risponde al modo reale in cui si gestisce un sinistro.</p>
+        <div class="grid-2">
           <article class="card reveal">
-            <span class="badge">In sviluppo</span>
-            <h3>Circle Carrozzerie</h3>
-            <p>Il gestionale del processo in officina: richieste, gestione della produzione e consegna del veicolo, con il flusso completo del sinistro sempre sotto controllo.</p>
-            <a class="card-link" href="carrozzerie.html">Approfondisci</a>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>
+            </div>
+            <h3>Funziona dove si lavora</h3>
+            <p>Circle è su web e mobile e si usa negli stessi posti in cui il sinistro vive davvero: in ufficio, in officina e durante il sopralluogo. Non è un vezzo tecnologico, è il modo in cui il settore lavora.</p>
           </article>
           <article class="card reveal">
-            <span class="badge">In sviluppo</span>
-            <h3>Circle Periti</h3>
-            <p>La perizia guidata: un flusso strutturato che accompagna il perito in ogni fase della valutazione, con documentazione e comunicazione verso carrozzeria e compagnia.</p>
-            <a class="card-link" href="periti.html">Approfondisci</a>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H5l-2 2V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8z"/><path d="M9 11h.01M13 9h.01M13 14h.01"/></svg>
+            </div>
+            <h3>Meno telefonate, più flusso</h3>
+            <p>Gli assistenti AI di carrozzeria, perito e compagnia dialogano in modo asincrono: le giornate di tre professionisti non devono coincidere per far avanzare un sinistro.</p>
           </article>
           <article class="card reveal">
-            <span class="badge badge-roadmap">In roadmap</span>
-            <h3>Tracking sinistri</h3>
-            <p>Il tracciamento dei sinistri verso le compagnie assicurative: stato sempre aggiornato e dialogo asincrono tra i tre attori.</p>
-            <a class="card-link" href="tracking.html">Approfondisci</a>
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>I dati restano a chi li produce</h3>
+            <p>Modello federato: ogni attore resta proprietario dei propri dati. Nessuna informazione finisce in servizi cloud o strumenti di terze parti senza autorizzazione scritta.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14l-5-5 5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg>
+            </div>
+            <h3>Accanto ai gestionali esistenti</h3>
+            <p>Circle non chiede di sostituire gli strumenti verticali che già funzionano: aggiunge il pezzo che manca, il flusso tra gli attori.</p>
           </article>
         </div>
       </div>
@@ -173,6 +221,48 @@
           <li class="reveal"><strong>Convivenza con gli strumenti esistenti.</strong> Circle lavora accanto ai gestionali verticali già in uso.</li>
         </ul>
         <p style="margin-top:28px"><a class="btn btn-ghost" href="principi.html">Approfondisci il nostro approccio</a></p>
+      </div>
+    </section>
+
+    <!-- ===================== ROADMAP PER IL MERCATO ===================== -->
+    <section class="section" id="roadmap">
+      <div class="container">
+        <p class="section-kicker">La strada verso il mercato</p>
+        <h2 class="section-title">Quindici mesi, dalla progettazione alla validazione operativa</h2>
+        <p class="section-sub">Un piano con traguardi misurabili: il prodotto si dimostra sul campo, non su carta.</p>
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="t-fase">M1 – M9</span>
+            <h3>Progettazione e sviluppo</h3>
+            <p>Costruzione della piattaforma: Circle Carrozzerie e Circle Periti prendono forma, con i primi operatori coinvolti nella progettazione e integrazioni verso i gestionali esistenti.</p>
+          </li>
+          <li class="reveal">
+            <span class="t-fase">M10 – M15</span>
+            <h3>Dimostrazione in ambiente operativo</h3>
+            <p>Test sul campo presso 4–6 operatori: misurazione dei KPI e validazione finale del prodotto, prima di aprire alla distribuzione.</p>
+          </li>
+        </ol>
+
+        <div class="investor-panel reveal" id="investitori">
+          <div class="investor-grid">
+            <div>
+              <h2>Per investitori</h2>
+              <p class="inv-sub">Il sinistro auto è un processo enorme che ancora vive di telefonate, email e attese. Circle lo porta su un unico flusso.</p>
+              <ul class="inv-list">
+                <li><strong>Mercato ampio e frammentato.</strong> Ogni sinistro coinvolge carrozzeria, perito e compagnia: tre attori che oggi si coordinano a mano.</li>
+                <li><strong>Prodotto che i clienti adottano.</strong> Interfacce web e mobile pensate per il campo: la ragione per cui gli operatori scelgono Circle.</li>
+                <li><strong>Piano con KPI misurabili.</strong> Quindici mesi dalla progettazione alla validazione operativa, con dimostrazioni presso 4–6 operatori.</li>
+                <li><strong>Round seed aperto.</strong> Cerchiamo investitori strategici del settore automotive per accelerare prodotto, rete commerciale e avvio dell'espansione europea.</li>
+              </ul>
+            </div>
+            <div class="inv-box">
+              <h3>Vuoi approfondire?</h3>
+              <p>Il dossier completo — piano, scenari di round e KPI — si presenta in un incontro riservato.</p>
+              <a class="btn btn-primary" href="contatti.html">Richiedi il dossier</a>
+              <p class="inv-note">Trattiamo ogni informazione con la massima riservatezza.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -210,6 +300,7 @@
         <h4>Azienda</h4>
         <ul>
           <li><a href="principi.html">Il nostro approccio</a></li>
+          <li><a href="#investitori">Per investitori</a></li>
           <li><a href="contatti.html">Contatti</a></li>
         </ul>
       </div>
