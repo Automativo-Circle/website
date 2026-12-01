@@ -120,13 +120,22 @@ for p in PAGES:
     if 'name="theme-color"' not in txt: errors.append(f"{p}: manca theme-color")
 print("OK  5. SEO head completo in tutte le pagine." if not any(": manca" in e for e in errors) else "")
 
-# ---------- 6. Refosi noti ----------
-typos = ["Il tuo officina", "si misure", "Se al sei"]
+# ---------- 6. Refusi noti e anglicismi ----------
+typos = ["Il tuo officina", "si misure", "Se al sei", "vive sparsi", "di sospese", "che supporta",
+         "end-to-end", "reinterpretarla", "desk di un ufficio", "chiede di buttare", "doppioni di dati",
+         "stare in attesa allineato", "consulta sul proprio lato", "resta dimenticato", "come è fatta la tua perizia"]
 for t in typos:
     for p in PAGES:
         if t in (ROOT / p).read_text(encoding="utf-8"):
             errors.append(f"{p}: refuso residuo '{t}'")
-print("OK  6. Nessun refoso noto residuo." if not any("refuso" in e for e in errors) else "")
+print("OK  6. Nessun refuso noto residuo." if not any("refuso" in e for e in errors) else "")
+
+# ---------- 6b. Skip link: destinazione focalizzabile ----------
+for p in PAGES:
+    txt = (ROOT / p).read_text(encoding="utf-8")
+    if '<main id="contenuto" tabindex="-1">' not in txt:
+        errors.append(f"{p}: main senza tabindex=\"-1\" (skip link non sposta il focus)")
+print("OK  6b. Skip link: tutte le pagine hanno main con tabindex=-1." if not any("skip link" in e for e in errors) else "")
 
 # ---------- 7. Navigazione coerente in tutte le pagine ----------
 nav_expect = ["prodotti", "perche", "investitori"]
