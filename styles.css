@@ -173,6 +173,13 @@ img { max-width: 100%; height: auto; display: block; }
   margin-bottom: 34px;
 }
 .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+.hero-figure { margin: 54px auto 0; max-width: 1040px; }
+.hero-figure img {
+  display: block; width: 100%; height: auto;
+  border-radius: var(--raggio);
+  border: 1px solid var(--bordo);
+  box-shadow: var(--ombra);
+}
 
 /* ---------- Hero delle pagine interne ---------- */
 .page-hero {
