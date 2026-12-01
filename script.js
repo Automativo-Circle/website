@@ -6,6 +6,11 @@
 (function () {
   'use strict';
 
+  /* JavaScript attivo: aggiunge la classe "js" a <html>, che attiva le
+     animazioni d'ingresso (html.js .reveal in styles.css). Senza JavaScript
+     tutti i contenuti restano visibili. */
+  document.documentElement.classList.add('js');
+
   /* ---------- Menu mobile ---------- */
   var toggle = document.querySelector('.nav-toggle');
   var menu = document.getElementById('menu');
@@ -77,10 +82,21 @@
       var ruolo = get('f-ruolo');
       var email = get('f-email').trim();
       var msg = get('f-messaggio').trim();
-      if (!nome || !ruolo || !email || !msg) {
+      /* Segna i campi obbligatori non validi (mancanti o email malformata)
+         e porta il focus sul primo: la finestra di messaggio role="alert"
+         spiega cosa correggere. */
+      var invalidi = [];
+      form.querySelectorAll('input, select, textarea').forEach(function (campo) {
+        if (campo.required && !campo.validity.valid) {
+          campo.setAttribute('aria-invalid', 'true');
+          invalidi.push(campo);
+        } else {
+          campo.removeAttribute('aria-invalid');
+        }
+      });
+      if (!nome || !ruolo || !email || !msg || invalidi.length) {
         form.classList.add('form-error');
-        var primoVuoto = form.querySelector('input:invalid, select:invalid, textarea:invalid');
-        if (primoVuoto) { primoVuoto.focus(); }
+        if (invalidi.length) { invalidi[0].focus(); }
         return;
       }
       form.classList.remove('form-error');

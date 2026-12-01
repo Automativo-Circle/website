@@ -6,6 +6,8 @@
   --blu: #406ae0;
   --ciano: #40bce5;
   --grad: linear-gradient(120deg, var(--blu), var(--ciano));
+  /* Variante a contrasto sicuro (WCAG AA) per testo e icone bianche */
+  --grad-sicuro: linear-gradient(120deg, #2f56c5, #16719c);
   --scuro: #16181d;
   --testo: #2b2f36;
   --testo-muto: #555b64;
@@ -51,7 +53,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* ---------- Testo con gradiente (come il logo) ---------- */
 .grad-text {
-  background: var(--grad);
+  background: var(--grad-sicuro);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -70,7 +72,7 @@ img { max-width: 100%; height: auto; display: block; }
   cursor: pointer;
 }
 .btn-primary {
-  background: var(--grad);
+  background: var(--grad-sicuro);
   color: #fff;
   box-shadow: 0 8px 22px rgba(64, 106, 224, .32);
 }
@@ -209,6 +211,7 @@ img { max-width: 100%; height: auto; display: block; }
   color: var(--blu);
   margin-bottom: 10px;
 }
+.section-muted .section-kicker { color: #3457b8; }
 .section-title {
   font-size: clamp(1.7rem, 3.6vw, 2.3rem);
   font-weight: 800; letter-spacing: -.01em;
@@ -256,7 +259,7 @@ img { max-width: 100%; height: auto; display: block; }
   width: 52px; height: 52px;
   display: grid; place-items: center;
   border-radius: 12px;
-  background: var(--grad);
+  background: var(--grad-sicuro);
   color: #fff;
   margin-bottom: 18px;
   box-shadow: 0 8px 18px rgba(64, 106, 224, .28);
@@ -338,7 +341,7 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .split-reverse { grid-template-columns: 1.05fr 1fr; }
 .split-media .figure { margin-bottom: 0; }
-.split-body h3 {
+.split-body h2 {
   font-size: clamp(1.3rem, 2.6vw, 1.7rem);
   color: var(--scuro);
   font-weight: 800;
@@ -380,7 +383,7 @@ img { max-width: 100%; height: auto; display: block; }
 .step-num {
   font-size: 2rem;
   font-weight: 800;
-  background: var(--grad);
+  background: var(--grad-sicuro);
   -webkit-background-clip: text; background-clip: text;
   color: transparent;
   display: block;
@@ -405,7 +408,7 @@ img { max-width: 100%; height: auto; display: block; }
 .mini-flow .mini-num {
   position: absolute; left: 16px; top: 18px;
   width: 26px; height: 26px; border-radius: 50%;
-  background: var(--grad);
+  background: var(--grad-sicuro);
   color: #fff;
   font-size: .85rem; font-weight: 700;
   display: grid; place-items: center;
@@ -426,7 +429,7 @@ img { max-width: 100%; height: auto; display: block; }
   flex: 0 0 auto;
   width: 40px; height: 40px;
   border-radius: 10px;
-  background: var(--grad);
+  background: var(--grad-sicuro);
   display: grid; place-items: center;
   color: #fff;
 }
@@ -439,7 +442,7 @@ img { max-width: 100%; height: auto; display: block; }
 .cta-panel {
   background:
     radial-gradient(600px 300px at 85% -20%, rgba(255, 255, 255, .22), transparent 60%),
-    var(--grad);
+    var(--grad-sicuro);
   color: #fff;
   border-radius: 22px;
   padding: 64px 32px;
@@ -537,23 +540,28 @@ img { max-width: 100%; height: auto; display: block; }
   font-size: .88rem;
 }
 
-/* ---------- Animazioni di ingresso ---------- */
-.reveal {
+/* ---------- Animazioni di ingresso (attive solo con JavaScript) ---------- */
+.reveal { opacity: 1; transform: none; }
+html.js .reveal {
   opacity: 0; transform: translateY(20px);
   transition: opacity .6s ease, transform .6s ease;
 }
-.reveal.visibile { opacity: 1; transform: none; }
+html.js .reveal.visibile { opacity: 1; transform: none; }
 
 /* ---------- Accessibilità ---------- */
 :focus-visible {
-  outline: 3px solid var(--ciano);
+  outline: 3px solid var(--blu);
   outline-offset: 3px;
   border-radius: 4px;
 }
+/* Il focus del salto al contenuto non mostra il contorno */
+main:focus { outline: none; }
+/* Le ancore non finiscono sotto l'header sticky */
+section[id], main[id] { scroll-margin-top: 96px; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .reveal, html.js .reveal { opacity: 1; transform: none; transition: none; }
   .hero-glow { animation: none; }
 }
 
@@ -635,7 +643,7 @@ img { max-width: 100%; height: auto; display: block; }
   font-size: clamp(1.7rem, 3.4vw, 2.3rem);
   font-weight: 800;
   line-height: 1;
-  background: var(--grad);
+  background: var(--grad-sicuro);
   -webkit-background-clip: text; background-clip: text;
   color: transparent;
   margin-bottom: 8px;
@@ -710,6 +718,12 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* ---------- Form contatti ---------- */
 .contact-col { min-width: 0; }
+.contact-col h2 {
+  font-size: clamp(1.35rem, 2.6vw, 1.8rem);
+  color: var(--scuro);
+  font-weight: 800;
+  margin-bottom: 14px;
+}
 .form-card {
   background: var(--superficie);
   border: 1px solid var(--bordo);
@@ -717,7 +731,7 @@ img { max-width: 100%; height: auto; display: block; }
   box-shadow: var(--ombra);
   padding: clamp(24px, 4vw, 36px);
 }
-.form-card h3 { color: var(--scuro); font-size: 1.3rem; margin-bottom: 6px; }
+.form-card h2 { color: var(--scuro); font-size: 1.3rem; margin-bottom: 6px; }
 .form-card .form-note { margin-bottom: 22px; }
 .contact-label {
   font-size: .78rem; font-weight: 700;
@@ -771,7 +785,7 @@ img { max-width: 100%; height: auto; display: block; }
   font-weight: 600;
 }
 .convivenza-chip.convivenza-circle {
-  background: var(--grad);
+  background: var(--grad-sicuro);
   color: #fff;
   border-color: transparent;
   box-shadow: 0 8px 18px rgba(64, 106, 224, .30);
