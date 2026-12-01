@@ -483,6 +483,8 @@ img { max-width: 100%; height: auto; display: block; }
 .contact-card a.mail:hover { text-decoration: underline; }
 .contact-card p { font-size: .95rem; color: var(--testo-muto); margin-top: 8px; }
 .contact-meta { margin-top: 18px; font-size: .92rem; color: var(--testo-grigio); }
+.contact-photo { padding: 10px; }
+.contact-photo img { border-radius: 12px; }
 
 .form-grid { display: grid; gap: 16px; }
 .field label {
