@@ -25,6 +25,14 @@ python3 -m http.server 8000
 # poi apri http://localhost:8000/
 ```
 
+## Verifiche automatiche
+
+```bash
+python3 verify_site.py
+```
+
+Controlla che ogni classe usata nell'HTML abbia uno stile corrispondente, che i link interni e gli anchor puntino a destinazioni esistenti, che i tag siano bilanciati e che la navigazione sia coerente su tutte le pagine.
+
 ## Flusso di pubblicazione
 
 - Il lavoro avviene sul branch **`staging`** (commit piccoli, messaggi in italiano).
