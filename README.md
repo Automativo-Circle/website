@@ -10,13 +10,18 @@ Sito statico di **Circle Claims S.r.l.** (startup innovativa, Milano): la piatta
 index.html        Home: flusso, prodotti, benefici, roadmap e sezione investitori
 carrozzerie.html  Circle Carrozzerie — il gestionale del processo in officina
 periti.html       Circle Periti — la perizia guidata
-tracking.html     Tracking sinistri — il tracciamento verso le compagnie
-principi.html     L'approccio: principi di progetto e modello federato
+tracking.html     Circle Tracking — il tracciamento verso le compagnie
+principi.html     Principi: le regole di progetto di Circle
 contatti.html     Contatti: form mailto (nessun dato viene inviato a server)
 styles.css        Stili (brand blu → ciano, Inter + Sora)
 script.js         Menu mobile, reveal on scroll, form contatti
 assets/           Logo e illustrazioni SVG
 ```
+
+## Documentazione
+
+- `docs/analisi-mercato-sinistri-auto-italia.md` — analisi del mercato della gestione sinistri (fonti verificate, niente numeri non attribuiti).
+- `docs/superpowers/specs/2026-12-01-redesign-mirato-design.md` — specifica del redesign mirato: obiettivi, decisioni e verifiche.
 
 ## Sviluppo in locale
 
