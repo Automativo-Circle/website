@@ -872,3 +872,28 @@ section[id], main[id] { scroll-margin-top: 96px; }
   .timeline { grid-template-columns: 1fr; }
   .investor-grid { grid-template-columns: 1fr; }
 }
+
+/* ---------- Risorse (lead magnet) ---------- */
+.risorsa { max-width: 760px; }
+.risorsa-intro { font-size: var(--fs-md); color: var(--testo-muto); margin-bottom: 12px; }
+.risorsa-tempo { color: var(--testo-grigio); font-size: .95rem; margin-bottom: 28px; }
+.check-lista { list-style: none; padding: 0; margin: 0 0 32px; display: grid; gap: 14px; counter-reset: voce; }
+.check-voce {
+  display: flex; gap: 16px; align-items: flex-start;
+  background: var(--superficie); border: 1px solid var(--bordo);
+  border-radius: var(--raggio); padding: 18px 20px; box-shadow: var(--ombra);
+  break-inside: avoid;
+}
+.check-box { flex: 0 0 24px; width: 24px; height: 24px; margin-top: 2px; border: 2px solid var(--blu); border-radius: 6px; }
+.check-voce strong { display: block; color: var(--scuro); font-weight: 700; margin-bottom: 4px; }
+.check-voce p { margin: 0; color: var(--testo-muto); font-size: var(--fs-base); }
+.risorsa-chiusura { font-size: var(--fs-md); color: var(--scuro); margin-bottom: 28px; }
+.risorsa-cta { border-top: 1px solid var(--bordo); padding-top: 24px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.risorsa-cta p { margin: 0; font-weight: 600; color: var(--scuro); }
+@media print {
+  .site-header, .site-footer, .hero-actions, .risorsa-cta, .skip-link, .breadcrumb { display: none !important; }
+  .page-hero { background: none; padding: 0 0 16px; }
+  .section { padding: 0; }
+  .check-voce { box-shadow: none; }
+  body { font-size: 12pt; }
+}

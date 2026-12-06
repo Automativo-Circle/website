@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-PAGES = ["index.html", "carrozzerie.html", "problemi-carrozzerie.html", "periti.html", "tracking.html", "principi.html", "contatti.html"]
+PAGES = ["index.html", "carrozzerie.html", "problemi-carrozzerie.html", "periti.html", "tracking.html", "principi.html", "contatti.html", "risorse.html"] + sorted(p.name for p in ROOT.glob("risorsa-*.html"))
 errors, warnings = [], []
 
 # ---------- 1. Classi CSS: HTML + JS vs styles.css ----------
