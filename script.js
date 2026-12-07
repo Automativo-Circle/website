@@ -113,3 +113,6 @@
     });
   }
 })();
+
+// Pulsante «Stampa» delle risorse
+document.querySelectorAll('.js-stampa').forEach(function (b) { b.addEventListener('click', function () { window.print(); }); });

@@ -1,0 +1,31 @@
+{
+ "slug": "mappa-pratica-sinistro",
+ "keyword": "MAPPA",
+ "titolo": "La mappa di una pratica di sinistro",
+ "sotto": "Le cinque tappe e il punto in cui le pratiche si fermano davvero.",
+ "intro": "Se sai dove guardare, sai chi chiamare. Questa mappa mostra il percorso di una pratica dalla apertura alla lavorazione e dove, di solito, resta ferma.",
+ "tempo": "3 minuti",
+ "passi": [
+  [
+   "Apertura pratica e documenti",
+   "Giorno 0. Si raccoglie la documentazione e si apre la pratica."
+  ],
+  [
+   "Foto e documentazione del danno",
+   "Giorno 0-1. Foto fatte bene e caricate."
+  ],
+  [
+   "Perizia",
+   "Il perito valuta il danno. Qui parte l'attesa."
+  ],
+  [
+   "Autorizzazione della compagnia",
+   "Senza l'autorizzazione non si parte con la riparazione."
+  ],
+  [
+   "Ordine ricambi e lavorazione",
+   "È il punto che scorre meglio: il carrozziere sa fare il suo lavoro."
+  ]
+ ],
+ "chiusura": "Le pratiche ferme si incastrano quasi sempre tra la perizia e l'autorizzazione: la perizia è fatta, l'autorizzazione non arriva e nessuno sa chi deve spingere. Sapere che l'intervallo è quello è già metà della soluzione, ed è esattamente il tratto che Circle tiene d'occhio."
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "checklist-foto-danno",
+ "keyword": "FOTO",
+ "titolo": "Checklist: come fotografare il danno",
+ "sotto": "Le cinque foto che evitano alla perizia di tornare indietro.",
+ "intro": "La maggior parte delle pratiche si blocca per foto scadenti, non per colpa della compagnia. Questa checklist si usa in officina, con il telefono in mano, prima di caricare la pratica.",
+ "tempo": "5 minuti",
+ "passi": [
+  [
+   "Una foto intera con la targa leggibile",
+   "Inquadra tutta l'auto. La targa deve potersi leggere senza ingrandire."
+  ],
+  [
+   "Il 3/4 laterale dal lato del danno",
+   "È l'inquadratura che il perito si aspetta: mostra l'estensione del danno e la forma dell'auto."
+  ],
+  [
+   "Un dettaglio del danno con un riferimento di scala",
+   "Metti accanto al danno un oggetto di misura nota (una mano, un metro). Senza scala il perito non sa quanto è grande."
+  ],
+  [
+   "Numero di telaio e contachilometri",
+   "Due foto semplici, spesso dimenticate: sono tra i motivi più comuni di richiesta di integrazione."
+  ],
+  [
+   "Luce frontale, niente zoom digitale",
+   "Fotografa con la luce alle spalle. Lo zoom digitale sfoca: avvicinati con il corpo, non con le dita."
+  ]
+ ],
+ "chiusura": "Cinque minuti in officina ti risparmiano una settimana di attesa. Meglio caricare le foto una volta bene che due volte male."
+}
